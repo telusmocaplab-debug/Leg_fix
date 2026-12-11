@@ -1,0 +1,2 @@
+file,frames,thigh_cm,shin_cm,shin_thigh,knee_pct,skeleton_cm,floor_cm,sink_pct,angle_spikes_per_1000f,position_pops,knee_backward_pct,slide_cm_s,orig,upper_max_diff_deg,orig_angle_spikes_per_1000f,orig_knee_backward_pct,status,issues
+Batch_E_Gaps (incl. jumps)_Step_over_Small gap (_0.3 m)_020_Actor_04_legfix.bvh,1801,43.0,43.8,1.02,28.3,177.0,-0.0,0.0,0.0,0,1.9,13.3,Batch_E_Gaps (incl. jumps)_Step_over_Small gap (_0.3 m)_020_Actor_04.bvh,0.0,0.0,1.9,PASS,

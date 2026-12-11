@@ -1,0 +1,21 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Mocap data - sensitive and large, never commit
+*.bvh
+*.fbx
+*.motive
+*.tak
+*.c3d
+*.mp4
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# CSV files are NOT ignored for now (reports, logs, actor_sizes.csv are kept).
